@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="tanya.back/tanya.back.csproj" />
+  <Project Path="tanya.front/tanya.front.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

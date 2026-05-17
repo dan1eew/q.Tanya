@@ -1,0 +1,6 @@
+@tanya.back_HostAddress = http://localhost:5283
+
+GET {{tanya.back_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
